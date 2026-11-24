@@ -6,7 +6,7 @@ As a Fullstack Developer, I build scalable, user-focused web applications using 
 
 ---
 
-<details>
+<details open="">
 <summary>
   ✨ Tech stack currently using:
 </summary>
@@ -31,7 +31,7 @@ As a Fullstack Developer, I build scalable, user-focused web applications using 
 </details>
 <br>
 
-<details>
+<details open="">
 <summary>
   🌱 Looking forward to learn:
 </summary>
