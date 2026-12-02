@@ -60,7 +60,7 @@ As a Fullstack Developer, I build scalable, user-focused web applications using 
 
 <h4> Connect with me🤝: <h4>
   </hr>
-  <a href="mailto:akhmad.ardi1711@gmail.com">
+  <a href="mailto:akhmad.ardiansyah1711@gmail.com">
     <img align="left" alt="Akhmad Ardiansyah Amnur | Gmail" width="26px" src="https://www.vectorlogo.zone/logos/gmail/gmail-icon.svg" />
   </a>
   <a href="https://www.instagram.com/ardi.17__/">
