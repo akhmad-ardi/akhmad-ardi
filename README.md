@@ -49,9 +49,7 @@ As a Fullstack Developer, I build scalable, user-focused web applications using 
 <br>
 <p align="center">
   <a href="https://github.com/akhmad-ardi">
-      <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=akhmad-ardi&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-      <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=akhmad-ardi&layout=pie&theme=dark"/>
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=akhmad-ardi&radius=16&hide_border=true&theme=github&area=true&order=5" height="300" alt="activity-graph graph"  />
+      <img src="https://githubcard.com/akhmad-ardi.svg?d=-OzIfAY2M39e" height="300" alt="activity-graph graph"  />
   </a>
 </p>
 </details>
