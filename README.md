@@ -38,7 +38,7 @@ As a Fullstack Developer, I build scalable, user-focused web applications using 
   🌱 Looking forward to learn:
 </summary>
   <code><a href="https://godotengine.org/" target="_blank"><img height="30" src="https://www.vectorlogo.zone/logos/godotengine/godotengine-icon.svg"></a></code></code>
-  <code><a href="https://godotengine.org/" target="_blank"><img height="30" src="https://www.vectorlogo.zone/logos/rust-lang/rust-lang-icon.svg"></a></code></code>
+  <code><a href="https://rust-lang.org/" target="_blank"><img height="30" src="https://www.vectorlogo.zone/logos/rust-lang/rust-lang-icon.svg"></a></code></code>
    <br>
 </details>
 <br>
