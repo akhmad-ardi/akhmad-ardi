@@ -52,7 +52,7 @@ As a Fullstack Developer, I build scalable, user-focused web applications using 
 <br>
 <p align="center">
   <a href="https://github.com/akhmad-ardi">
-      <img src="https://githubcard.com/akhmad-ardi.svg?d=-OzIfAY2M39e" height="300" alt="activity-graph graph"  />
+      <img src="https://githubcard.com/akhmad-ardi.svg?d=-OzIfAY2M39e" alt="activity-graph graph"  />
   </a>
 </p>
 </details>
